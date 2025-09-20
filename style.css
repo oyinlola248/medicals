@@ -1,0 +1,645 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+    overflow-x: hidden;
+}
+.pink{
+    display: flex;
+    justify-content: space-around;
+     position: fixed;
+    top: 0;
+    width: 100%;
+    background-color: blue;
+}
+
+.pink ul li a{
+    text-decoration: none;
+    font-size: 20px;
+    color: white;
+}
+
+.pink ul li a:hover{
+    color: black;
+}
+
+.pink ul li{
+    list-style: none;
+    display: inline;
+}
+
+.pink ul li{
+    padding: 20px;
+}
+
+.pink h3{
+    font-size: 30px;
+    margin-right: 90px;
+    color: white;
+}  
+
+header{
+    background-color: blue;
+    padding: 50px;
+    color: white;
+    display: flex;
+    justify-content: space-around;
+}
+
+header .one h1{
+    font-size: 40px;
+    margin-bottom: 10px;
+    font-family: sans-serif;
+}
+
+header .one h2{
+    font-size: 50px;
+    font-family: sans-serif;
+    margin-bottom: 20px;
+}
+
+header h5{
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 30px;
+    font-family: "Nata Sans", sans-serif;
+}
+
+header p{
+    font-size: 20px;
+    width: 60%;
+    margin-bottom: 30px;
+}
+
+header .two{
+    /* display: inline; */
+}
+
+header .three{
+    padding: 10px 50px;
+    background-color: white;
+    border-color: white;
+    border-radius: 20px;
+    margin-right: 20px;
+    margin-bottom: 10px;
+}
+
+header .three a{
+    text-decoration: none;
+    color: blue;
+}
+
+header .four{
+    padding: 10px 50px;
+    background-color:  skyblue;
+    border-color:  skyblue;
+    border-radius: 20px;
+}
+
+header .four a{
+    text-decoration: none;
+    color: white;
+}
+
+header img{
+    width: 50%;
+}
+
+section{
+    background-color: white;
+    padding: 50px;
+}
+
+section{
+    display: flex;
+}
+
+section{
+    gap: 50px;
+}
+
+section h3{
+    font-size: 50px;
+    font-weight: 400;
+    margin-bottom: 50px;
+    font-family: "Rubik", sans-serif;
+}
+
+section .four{
+    margin-left: 90px;
+}
+
+section p{
+    font-size: 19px;
+    width: 60%;
+    line-height: 30px;
+    margin-bottom: 30px;
+    font-family: "Rubik", sans-serif;
+    margin-right: 10px;
+}
+
+section .five a{
+    text-decoration: none;
+    color: black;
+}
+
+section .five{
+    border-radius: 20px;
+    border-color: blue;
+    background-color: white;
+    padding: 10px 50px;
+}
+
+article{
+    padding: 80px;
+    background-color: blue;
+}
+
+article h1{
+    font-size: 60px;
+    font-weight: 400;
+    margin-bottom: 20px;
+    color: white;
+}
+
+article h5{
+    font-size: 20px;
+    color: white;
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+article .van{
+    font-size: 25px;
+    color: white;
+} 
+
+article .container{
+    display: flex;
+}
+
+article .pot5{
+    text-align: center;
+}
+
+article .container{
+    gap: 30px;
+    margin-top: 80px;
+}
+
+article .buy{
+    background-color: whitesmoke;
+    padding: 20px;
+}
+
+article h3{
+    font-size: 20px;
+}
+
+article .pot1{
+    font-size: 19px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+article .pot2{
+    font-size: 19px;
+    width: 80%;
+    margin-top: 20px;
+    /* text-align: center; */
+}
+
+article .pot3{
+    font-size: 19px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+article .pot4{
+    font-size: 19px;
+    width: 100%;
+    margin-top: 20px;
+}
+
+.container .buy img{
+    margin-top: 20px;
+}
+
+.container .buy h3{
+    margin-top: 20px;
+}
+
+.combined .but{
+    font-size: 50px;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 30px;
+}
+
+
+.combined .nut{
+    gap: 50px;
+    margin-top: 50px;
+    margin-left: 80px;
+}
+
+.combined .boy{
+    position: relative;
+    display: inline-block;
+}
+
+.combined .boy img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.combined .girl{
+    position: absolute;
+    bottom: 5px;
+    left: 50%;
+    transform: translatex(-50%); 
+    color: black;
+    align-items: center;
+}
+
+.combined .girl:hover{
+    background-color: blue;
+    border-radius: 20px;
+    padding: 10px 10px;
+    color: white;
+}
+
+.nut .girl h4{
+    font-size: 30px;
+}
+
+.nut .girl h6{
+    font-size: 20px;
+}
+
+.bottle{
+    margin-top: 60px;
+    /* padding: 60px; */
+}
+
+.bottle h1{
+    margin-top: 40px;
+    margin-bottom: 70px;
+    font-size: 60px;
+    text-align: center;
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-weight: 400;
+}
+
+.bottle .bolu h2{
+    margin-bottom: 70px;
+    font-size: 30px;
+    text-align: center;
+    font-family: "Outfit", sans-serif;
+}
+
+.bolu .bola img{
+    padding: 30px;
+     margin-left: 50px; 
+}
+
+.bottle .lola{
+    margin-top: 20px;
+   font-family: "Outfit", sans-serif;
+}
+
+.bottle .lolo{
+    margin-top: 20px;
+}
+
+form{
+    display: flex;
+}
+
+form{
+    padding-top: 20px;
+    padding-bottom: 60px;
+    padding-left: 60px;
+    /* padding-right: 60px; */
+    gap: 70px;
+    background-color: whitesmoke;
+    margin-top: 50px;
+}
+
+form .lade{
+    background-color: blue;
+    padding: 20px;
+    margin-top: 50px;
+}
+
+form img{
+    margin-top: 50px;
+    margin-left: 70px;
+}
+
+form .lade .ladu h3{
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+    margin-top: 40px;
+}
+
+form .lade .ladu p{
+    font-size: 20px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+form .lade .ladu{
+    text-align: center;
+    width: 90%;
+}
+
+form .lade .ladd{
+    padding: 20px;
+}
+
+form .lade .ladd .teeth{
+    padding: 10px 40px;
+    background-color: skyblue;
+    border-color: skyblue;
+    border-radius: 20px;
+}
+
+form .lade .ladd .teeth a{
+    text-decoration: none;
+    color: white;
+}
+
+form .lade .ladd .tot{
+    width: 700px;
+    height: 50px;
+    font-size: 18px;
+    padding: 15px;
+}
+
+
+form .lade .ladd .tat{
+    width: 700px;
+    height: 50px;
+    font-size: 18px;
+    padding: 15px;
+}
+
+form .lade .ladd .tut{
+    width: 700px;
+    height: 200px;
+    font-size: 18px;
+    padding: 15px;
+}
+footer .seven{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+footer .bolu{
+    background-color: white;
+    width: 50px;
+}
+
+footer{
+    background-color: black;
+    color: white;
+}
+
+/* footer .ismail{
+    display: flex;
+} */
+
+footer .ismail{
+    gap: 20px;
+}
+
+footer h5{
+    font-size: 30px;
+}
+
+footer ul li a{
+    font-size: 20px;
+    text-decoration: none;
+    color: white;
+    line-height: 2rem;
+}
+
+footer ul li{
+    list-style: none;
+}
+
+footer i{
+    color: white;
+}
+
+footer div h5{
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+footer h2{
+    margin-top: 10px;
+}
+footer .pets{
+    font-size: 20px;
+    text-align: center;
+}
+footer .pets .days {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 50px;
+}
+footer .pets .contact-info {
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+
+footer ul li{
+    font-size: 20px;
+    line-height: 2rem;
+}
+
+
+
+
+/* Media query starts here */
+@media screen and (max-width: 768px){
+    .pink ul li{
+        display: none;
+    }
+
+    header{
+        flex-direction:column;
+    }
+
+    header .two{
+        display: flex;
+    }
+
+    header .four{
+        padding: 8px 20px;
+        border-radius: 20px;
+      
+    }
+
+    header .three{
+        padding: 8px   20px;
+    }
+
+    header img{
+        width: 100%;
+        margin-top: 15px;
+    } 
+
+    header p {
+        width: 100%;
+    }
+
+    section {
+        flex-direction: column;
+        padding: 10px;
+    }
+
+    section h3{
+        font-size: 28px;
+        margin-bottom: 15px;
+    }
+
+    section img{
+        width: 100%;
+    }
+
+    section p{
+        width: 90%;
+        font-size: 18px;
+        /* text-align: center; */
+    }
+
+    article .container, .combined .nut, .bottle .bolu .bola {
+        flex-direction: column;
+    }
+
+    article{
+        padding: 20px;
+    }
+
+    article h1{
+        font-size: 40px;
+    }
+
+    article .van{
+        margin-bottom: 10px;
+    }
+
+    article .buy{
+        text-align: center;
+    }
+
+    article .pot2{
+        margin-left: 25px;
+    }
+    .bolu .bola img, .combined .nut .boy img {
+        width: 100%;
+    }
+
+    form {
+        flex-direction: column;
+    }
+
+    .shop, .rod {
+        width: 100%;
+    }
+
+    .combined .nut .boy{
+        margin-right: 50px;
+    }
+
+    .combined .nut .boy .girl h4{
+        font-size: 17px;
+    }
+
+    .combined .nut .boy .girl h6{
+        font-size: 13px;
+    }
+    
+    .bottle .bolu .bola{
+        margin-right: 80px;
+    }
+
+    form{
+        padding: 10px;
+        text-align: center;
+    }
+
+    form .lade .ladd{
+        width: 100%;
+    }
+
+    form img{
+        width: 250px;
+        /* margin-bottom: 10px; */
+    }
+
+    form .lade{
+        /* width: 400px; */
+        padding: 10px;
+        margin-top: 10px;
+    }
+
+    form  .lade .ladu h3{
+        font-size: 20px;
+    }
+
+    form .lade .ladu p{
+        font-size: 15px;
+        /* width: 40%; */
+    }
+
+    form .lade .ladd .tot{
+        width: 200px;
+        height: 50px;
+        font-size: 18px;
+    }
+
+    form .lade .ladd .tat{
+        width: 200px;
+        height: 50px;
+        font-size: 18px;
+    }
+
+    form .lade .ladd .tut{
+        width: 200px;
+        height: 160px;
+        font-size: 18px;
+    }
+
+        footer .seven{
+        flex-direction: column;
+        text-align: center;
+    }
+
+    footer .seven .ismail h5{
+        font-size: 20px;
+    }
+
+    /* footer .seven .ismail img{
+        width: 20%;
+        margin-left: 20px;
+        margin-top: 10px;
+    } */
+    footer .pets .days, footer .pets .contact-info {
+        /* margin-top: ; */
+        gap: 15px;
+        flex-direction: column;
+    }
+
+
+}
